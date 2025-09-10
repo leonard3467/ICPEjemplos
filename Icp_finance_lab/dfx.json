@@ -1,0 +1,26 @@
+{
+  "canisters": {
+    "Icp_finance_lab_backend": {
+      "main": "src/Icp_finance_lab_backend/main.mo",
+      "type": "motoko"
+    },
+    "Icp_finance_lab_frontend": {
+      "dependencies": [
+        "Icp_finance_lab_backend"
+      ],
+      "source": [
+        "src/Icp_finance_lab_frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "Icp_finance_lab_frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
